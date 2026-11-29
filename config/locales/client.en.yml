@@ -1,0 +1,20 @@
+en:
+  js:
+    discourse_captchala:
+      not_completed: "Please complete the CAPTCHA to continue."
+      error: "CAPTCHA verification did not pass. Please try again."
+      unavailable: "CAPTCHA service is temporarily unavailable. Please try again shortly."
+  admin_js:
+    site_settings:
+      categories:
+        captchala: "CaptchaLa"
+  site_settings:
+    captchala_enabled: "Enable CaptchaLa CAPTCHA protection on this site."
+    captchala_app_key: "App Key — find this in your CaptchaLa dashboard at dash.captcha.la. Required."
+    captchala_app_secret: "App Secret — server-side only, never sent to the browser. Required."
+    captchala_lang: "Language tag (e.g. ja, pt-BR). Leave empty to follow the visitor's browser."
+    captchala_protect_signup: "Require CAPTCHA on the signup form."
+    captchala_protect_login: "Require CAPTCHA on the login form."
+    captchala_protect_password_reset: "Require CAPTCHA on the forgot-password form."
+    captchala_protect_invite: "Require CAPTCHA when accepting an invite."
+    captchala_protect_login_code: "Require CAPTCHA before an email login or signup code is sent (email-code login)."

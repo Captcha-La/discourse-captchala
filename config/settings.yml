@@ -1,0 +1,29 @@
+plugins:
+  captchala_enabled:
+    default: false
+    client: true
+  captchala_app_key:
+    default: ""
+    client: true
+    regex: '^[A-Za-z0-9_\-]*$'
+  captchala_app_secret:
+    default: ""
+    secret: true
+  captchala_lang:
+    default: ""
+    client: true
+  captchala_protect_signup:
+    default: true
+    client: true
+  captchala_protect_login:
+    default: true
+    client: true
+  captchala_protect_password_reset:
+    default: true
+    client: true
+  captchala_protect_invite:
+    default: true
+    client: true
+  captchala_protect_login_code:
+    default: true
+    client: true

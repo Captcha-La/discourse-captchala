@@ -1,0 +1,27 @@
+en:
+  site_settings:
+    captchala_enabled: "Enable CaptchaLa CAPTCHA protection on this site."
+    captchala_app_key: "App Key — find this in your CaptchaLa dashboard at dash.captcha.la. Required."
+    captchala_app_secret: "App Secret — server-side only, never sent to the browser. Required."
+    captchala_lang: "Language tag (e.g. ja, pt-BR). Leave empty to follow the visitor's browser."
+    captchala_protect_signup: "Require CAPTCHA on the signup form."
+    captchala_protect_login: "Require CAPTCHA on the login form."
+    captchala_protect_password_reset: "Require CAPTCHA on the forgot-password form."
+    captchala_protect_invite: "Require CAPTCHA when accepting an invite."
+    captchala_protect_login_code: "Require CAPTCHA before an email login or signup code is sent (email-code login)."
+  discourse_captchala:
+    errors:
+      generic: "CAPTCHA verification did not pass. Please try again."
+      empty_token: "Please complete the CAPTCHA."
+      invalid_token: "CAPTCHA verification did not pass. Please try again."
+      test_always_fail: "CAPTCHA verification did not pass. Please try again."
+      client_only_rejected_api_reachable: "CAPTCHA verification did not pass. Please try again."
+      token_consumed: "CAPTCHA token already used. Please try again."
+      token_expired: "CAPTCHA token expired. Please try again."
+      token_action_mismatch: "CAPTCHA was solved for a different form. Please try again."
+      request_failed: "CAPTCHA service is temporarily unavailable. Please try again shortly."
+      rate_limit_exceeded: "Too many CAPTCHA attempts. Please wait a moment."
+      invalid_app_key: "CAPTCHA configuration error — please contact the site owner."
+      invalid_app_secret: "CAPTCHA configuration error — please contact the site owner."
+      app_disabled: "CAPTCHA is currently disabled for this site."
+      issue_failed: "Could not start CAPTCHA verification. Please try again."

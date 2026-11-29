@@ -1,0 +1,35 @@
+// discourse-captchala — minimal styling for the widget container.
+//
+// Brand: CaptchaLa single-blue #3B82F6, SaaS-restrained. No gradients, no
+// neon. Discourse's own form spacing variables drive the layout so we
+// inherit dark/light mode automatically.
+
+.captchala-widget-container {
+  margin: 0.75em 0;
+  display: block;
+
+  .captchala-widget {
+    // The loader script renders into this node; we just set width and
+    // ensure it doesn't blow out narrow modals.
+    max-width: 100%;
+    min-height: 64px;
+  }
+}
+
+// Powered-by footer (rendered by the loader). Subtle, single line.
+.captchala-powered-by {
+  margin-top: 0.25em;
+  font-size: 0.75em;
+  color: var(--primary-medium);
+  opacity: 0.7;
+  text-align: right;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
